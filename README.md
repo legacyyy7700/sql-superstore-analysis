@@ -1,6 +1,7 @@
 # Superstore Sales Analysis with SQL
 
-Tools: SQLite, DB Browser for SQLite
+Tools: SQLite, DB Browser for SQLite  
+
 Dataset: Superstore Dataset by Vivek Chowdhury (Kaggle)
 
 ## Steps
